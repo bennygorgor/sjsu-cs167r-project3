@@ -1,0 +1,6 @@
+.cache/
+.quarto/
+.Rhistory
+.RData
+.Rproj.user/
+*_files/

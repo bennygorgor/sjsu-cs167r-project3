@@ -12,13 +12,14 @@ The project uses a single repository root. The analysis and report source share 
 | `analysis.R` | Data preparation, PCA, clustering, model validation, and budget logic |
 | `project_3_report.html` | Standalone rendered HTML deliverable with embedded figures |
 | `README.md` | Reproduction instructions and project overview |
+| [`AI_USAGE.md`](AI_USAGE.md) | AI contributions, analysis steps, and budget strategy comparison |
 | `.gitignore` | Excludes downloaded data and local editor or render working files |
 
 The table lists the files to track. Commit the `.qmd` and updated HTML together when results change. Git excludes the local `.cache/` directory, which holds the downloaded transaction data. To set up version control from the extracted submission, run the following in the project directory.
 
 ```sh
 git init
-git add .gitignore README.md analysis.R project_3_report.qmd project_3_report.html
+git add .gitignore AI_USAGE.md README.md analysis.R project_3_report.qmd project_3_report.html
 ```
 
 ## Reproduce the analysis
